@@ -1,0 +1,1 @@
+Playbox Copyright (c) 2019 Caleb Denio. This software is released under the GPL-3.0 license.
