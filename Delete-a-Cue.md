@@ -1,6 +1,6 @@
 ## Now that you've created a Cue, how do you delete it?
 
-1. Click the delete icon in the lower-left corner to enter Delete Mode.
+1. Click the delete icon in the lower-right corner to enter Delete Mode.
     - Click it again to exit Delete Mode.
 
 ![](delete-cue-1.jpg)
